@@ -34,3 +34,6 @@ Next is the create page
 This is what is displayed to the user. The user has to enter a link into the image box to display an image. The user must then select submit to have the TV Show created.
 
 Then the last is the contact page.
+![image](https://user-images.githubusercontent.com/44059808/69917438-01ecd100-145e-11ea-8dc2-c2c630a6e4c3.png)
+
+This page displays ways for the user to get in contact with the creator. some of the texts are links and can allow the user to go to the creators github etc.
