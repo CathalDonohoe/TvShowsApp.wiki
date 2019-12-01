@@ -26,6 +26,10 @@ If the delete button is clicked, the show is removed from the list and the page 
 
 If the edit button is clicked it brings the user to this page.
 
+![image](https://user-images.githubusercontent.com/44059808/69917399-63607000-145d-11ea-9136-22503e4c37e3.png)
+This is what is displayed then. The user has the option to edit the TV Show as they please.
+
+Next is the create page
 
 
 
