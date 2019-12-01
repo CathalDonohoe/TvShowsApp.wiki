@@ -34,9 +34,3 @@ Next is the create page
 This is what is displayed to the user. The user has to enter a link into the image box to display an image. The user must then select submit to have the TV Show created.
 
 Then the last is the contact page.
-
-
-
-
-
-
