@@ -30,6 +30,11 @@ If the edit button is clicked it brings the user to this page.
 This is what is displayed then. The user has the option to edit the TV Show as they please.
 
 Next is the create page
+![image](https://user-images.githubusercontent.com/44059808/69917411-97d42c00-145d-11ea-8b11-e99c46051af9.png)
+This is what is displayed to the user. The user has to enter a link into the image box to display an image. The user must then select submit to have the TV Show created.
+
+Then the last is the contact page.
+
 
 
 
