@@ -14,11 +14,17 @@ The options are as follows:
 
 The Logo will also bring the user to the home page if clicked
 
-The Slideshow on the home page is interactable.
+The Slideshow on the home page is interact-able.
 The First slide brings the user to the read page.
 The Second slide brings the user to the create page to add another TV Show.
 The Third slide brings the user to the contact page.
 
+![image](https://user-images.githubusercontent.com/44059808/69916936-fba82600-1458-11ea-9278-688edf021100.png)
+This is the read page. It displays the image, TV show starting year and the TV Show Title
+
+If the delete button is clicked, the show is removed from the list and the page automatically refreshes.
+
+If the edit button is clicked it brings the user to this page.
 
 
 
